@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
     <meta charset="UTF-8" />
@@ -592,7 +592,17 @@
 
             // محتوى القطاعات المحدث
             let contentHtml = '';
-            if (section === 'ems') {
+                        else if (section === 'laws') {
+                fetch('laws-content.html').then(res => res.text()).then(html => {
+                    dynamic.innerHTML = html;
+                });
+                return;
+            } else if (section === 'rewards') {
+                fetch('rewards-content.html').then(res => res.text()).then(html => {
+                    dynamic.innerHTML = html;
+                });
+                return;
+            } else if (section === 'ems') {
                 contentHtml = `
                     <h2><i class="fas fa-ambulance"></i> قطاع الهلال الأحمر</h2>
                     <p style="color:#cbd5e1;line-height:2;margin:1rem 0;">
