@@ -21,7 +21,7 @@
     <meta name="twitter:image" content="https://oaalo.github.io/ramah/logo.png" />
     <meta name="robots" content="index, follow, max-image-preview:large" />
 
-    <meta name="theme-color" content="#d641f2" />
+    <meta name="theme-color" content="#11212D" />
     <link rel="icon" type="image/png" href="logo.png" />
     <link rel="apple-touch-icon" href="logo.png" />
 
@@ -38,8 +38,8 @@
         body {
             font-family: 'Tajawal', sans-serif;
             letter-spacing: -0.2px;
-            background: #0d0d0d;
-            color: #f5f5f5;
+            background: #06141B;
+            color: #9BA8AB;
             overflow-x: hidden;
             scroll-behavior: smooth;
         }
@@ -68,9 +68,9 @@
             width: 100%;
             height: 100%;
             background:
-                radial-gradient(ellipse at 70% 10%, rgba(214, 65, 242, 0.15) 0%, transparent 50%),
-                radial-gradient(ellipse at 30% 90%, rgba(169, 97, 74, 0.25) 0%, transparent 55%),
-                linear-gradient(145deg, #0d0d0d 0%, #1a110e 40%, #0d0d0d 100%);
+                radial-gradient(ellipse at 70% 10%, rgba(74, 92, 106, 0.15) 0%, transparent 50%),
+                radial-gradient(ellipse at 30% 90%, rgba(37, 55, 69, 0.25) 0%, transparent 55%),
+                linear-gradient(145deg, #06141B 0%, #11212D 40%, #06141B 100%);
             background-blend-mode: normal;
         }
         .bg-glow {
@@ -79,7 +79,7 @@
             right: -10%;
             width: 70%;
             height: 80%;
-            background: radial-gradient(circle, rgba(214, 65, 242, 0.15) 0%, rgba(214, 65, 242, 0.02) 40%, transparent 70%);
+            background: radial-gradient(circle, rgba(74, 92, 106, 0.15) 0%, rgba(74, 92, 106, 0.02) 40%, transparent 70%);
             filter: blur(80px);
             animation: pulseGlow 6s ease-in-out infinite alternate;
         }
@@ -104,9 +104,9 @@
             align-items: center;
             justify-content: space-between;
             padding: 0.8rem 2.5rem;
-            background: rgba(13, 13, 13, 0.85);
+            background: rgba(6, 20, 27, 0.85);
             backdrop-filter: blur(14px);
-            border-bottom: 1px solid rgba(214, 65, 242, 0.1);
+            border-bottom: 1px solid rgba(74, 92, 106, 0.3);
             gap: 0.5rem;
             flex-wrap: wrap;
         }
@@ -118,7 +118,7 @@
         .ji-btn {
             background: transparent;
             border: none;
-            color: #f5f5f5;
+            color: #CCD0CE;
             font-family: 'Tajawal', sans-serif;
             font-size: 0.95rem;
             font-weight: 800;
@@ -127,8 +127,8 @@
             transition: 0.3s;
             border-radius: 6px;
         }
-        .ji-btn:hover { color: #d641f2; }
-        .ji-btn i { margin-left: 4px; font-size: 0.8rem; color: #d641f2; }
+        .ji-btn:hover { color: #4A5C6A; }
+        .ji-btn i { margin-left: 4px; font-size: 0.8rem; color: #4A5C6A; }
 
         .nav-links {
             display: flex;
@@ -139,7 +139,7 @@
             flex-wrap: wrap;
         }
         .nav-links a {
-            color: #b0b0b0;
+            color: #9BA8AB;
             font-size: 1rem;
             font-weight: 600;
             transition: 0.3s;
@@ -154,10 +154,10 @@
             right: 0;
             width: 0;
             height: 2px;
-            background: #d641f2;
+            background: #4A5C6A;
             transition: 0.3s;
         }
-        .nav-links a:hover { color: #f5f5f5; }
+        .nav-links a:hover { color: #CCD0CE; }
         .nav-links a:hover::after { width: 100%; }
 
         .navbar-right {
@@ -171,7 +171,7 @@
             gap: 0.6rem;
             font-size: 1.1rem;
             font-weight: 800;
-            color: #d6b5f2;
+            color: #CCD0CE;
             transition: 0.3s;
         }
         .logo:hover { opacity: 0.85; transform: scale(1.02); }
@@ -179,7 +179,7 @@
             width: 40px;
             height: 40px;
             border-radius: 50%;
-            border: 2px solid rgba(214, 65, 242, 0.4);
+            border: 2px solid rgba(74, 92, 106, 0.4);
             object-fit: cover;
         }
         @media (max-width: 768px) {
@@ -204,19 +204,19 @@
             border-radius: 50%;
             overflow: hidden;
             margin: 0 auto 1.4rem;
-            border: 2px solid rgba(214, 65, 242, 0.4);
-            box-shadow: 0 18px 45px rgba(214, 65, 242, 0.35), 0 0 0 8px rgba(214, 65, 242, 0.05);
-            background: #0d0d0d;
+            border: 2px solid rgba(74, 92, 106, 0.4);
+            box-shadow: 0 18px 45px rgba(6, 20, 27, 0.35), 0 0 0 8px rgba(74, 92, 106, 0.05);
+            background: #06141B;
         }
         .hero-logo img { width: 100%; height: 100%; display: block; object-fit: cover; }
 
         .hero .badge {
-            background: rgba(214, 65, 242, 0.15);
-            border: 1px solid rgba(214, 65, 242, 0.35);
+            background: rgba(74, 92, 106, 0.15);
+            border: 1px solid rgba(74, 92, 106, 0.35);
             padding: 0.4rem 1.6rem;
             border-radius: 60px;
             font-size: 0.85rem;
-            color: #d641f2;
+            color: #CCD0CE;
             font-weight: 700;
             letter-spacing: 1px;
             backdrop-filter: blur(4px);
@@ -226,9 +226,10 @@
             font-size: clamp(2.5rem, 7vw, 4.5rem);
             font-weight: 900;
             line-height: 1.2;
+            color: #CCD0CE;
         }
         .hero h1 .highlight {
-            background: linear-gradient(135deg, #d641f2, #a9614a, #d641f2);
+            background: linear-gradient(135deg, #CCD0CE, #9BA8AB, #4A5C6A);
             background-size: 200% 200%;
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
@@ -242,26 +243,27 @@
         }
         .hero p {
             font-size: 1.1rem;
-            color: #b0b0b0;
+            color: #9BA8AB;
             max-width: 650px;
             margin: 0.8rem auto 2rem;
             font-weight: 400;
         }
         .hero .cta-btn {
-            background: linear-gradient(145deg, #d641f2, #a9614a);
-            color: #fff;
+            background: linear-gradient(145deg, #253745, #11212D);
+            color: #CCD0CE;
             padding: 0.8rem 2.5rem;
             border-radius: 60px;
             font-weight: 700;
             font-size: 1rem;
-            border: none;
+            border: 1px solid rgba(74, 92, 106, 0.4);
             cursor: pointer;
             transition: 0.3s;
-            box-shadow: 0 8px 25px rgba(214, 65, 242, 0.25);
+            box-shadow: 0 8px 25px rgba(6, 20, 27, 0.25);
         }
         .hero .cta-btn:hover {
             transform: translateY(-3px);
-            box-shadow: 0 12px 35px rgba(214, 65, 242, 0.4);
+            border-color: #4A5C6A;
+            box-shadow: 0 12px 35px rgba(37, 55, 69, 0.4);
         }
 
         /* ===== البطاقات الرئيسية (القطاعات الـ 4 فقط) ===== */
@@ -279,9 +281,9 @@
             display: block;
             text-decoration: none;
             color: inherit;
-            background: rgba(255, 255, 255, 0.04);
+            background: #11212D;
             backdrop-filter: blur(12px);
-            border: 1px solid rgba(214, 65, 242, 0.1);
+            border: 1px solid #253745;
             border-radius: 32px;
             padding: 2.8rem 2rem;
             text-align: center;
@@ -301,9 +303,9 @@
         }
         .section-card:hover {
             transform: translateY(-8px) scale(1.02);
-            border-color: rgba(214, 65, 242, 0.3);
-            box-shadow: 0 20px 45px rgba(214, 65, 242, 0.15);
-            background: rgba(255, 255, 255, 0.07);
+            border-color: #4A5C6A;
+            box-shadow: 0 20px 45px rgba(6, 20, 27, 0.4);
+            background: #253745;
         }
         .section-card .icon {
             font-size: 3.5rem;
@@ -313,19 +315,19 @@
         .section-card h3 {
             font-size: 1.5rem;
             font-weight: 800;
-            color: #f5f5f5;
+            color: #CCD0CE;
             margin-bottom: 0.4rem;
         }
         .section-card p {
             font-size: 0.92rem;
-            color: #94a3b8;
+            color: #9BA8AB;
             font-weight: 400;
             line-height: 1.6;
         }
         .section-card .arrow {
             display: inline-block;
             margin-top: 1rem;
-            color: #d6b5f2;
+            color: #CCD0CE;
             font-size: 1.2rem;
             transition: 0.3s;
         }
@@ -349,9 +351,9 @@
             to { opacity: 1; transform: translateY(0); }
         }
         .content-wrapper .back-btn {
-            background: rgba(255, 255, 255, 0.05);
-            border: 1px solid rgba(255, 255, 255, 0.1);
-            color: #fff;
+            background: #11212D;
+            border: 1px solid #253745;
+            color: #CCD0CE;
             padding: 0.6rem 2rem;
             border-radius: 60px;
             font-size: 0.95rem;
@@ -362,17 +364,18 @@
             margin-bottom: 2rem;
         }
         .content-wrapper .back-btn:hover {
-            background: #d641f2;
-            border-color: #d641f2;
-            box-shadow: 0 0 25px rgba(214, 65, 242, 0.3);
+            background: #4A5C6A;
+            border-color: #4A5C6A;
+            box-shadow: 0 0 25px rgba(74, 92, 106, 0.3);
         }
         .content-card {
-            background: rgba(255, 255, 255, 0.04);
+            background: #11212D;
             backdrop-filter: blur(20px);
-            border: 1px solid rgba(214, 65, 242, 0.15);
+            border: 1px solid #253745;
             border-radius: 32px;
             padding: 3rem;
             box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+            color: #9BA8AB;
         }
 
         /* ===== تبويبات المكونات داخل الوظيفة ===== */
@@ -380,14 +383,14 @@
             display: flex;
             gap: 1rem;
             margin: 1.5rem 0 2rem;
-            border-bottom: 1px solid rgba(214, 65, 242, 0.15);
+            border-bottom: 1px solid #253745;
             padding-bottom: 1rem;
             flex-wrap: wrap;
         }
         .tab-btn {
-            background: rgba(255, 255, 255, 0.04);
-            border: 1px solid rgba(214, 65, 242, 0.2);
-            color: #cbd5e1;
+            background: #11212D;
+            border: 1px solid #253745;
+            color: #9BA8AB;
             padding: 0.6rem 1.5rem;
             border-radius: 30px;
             cursor: pointer;
@@ -397,10 +400,10 @@
             transition: 0.3s;
         }
         .tab-btn.active, .tab-btn:hover {
-            background: #d641f2;
-            color: #fff;
-            border-color: #d641f2;
-            box-shadow: 0 4px 15px rgba(214, 65, 242, 0.3);
+            background: #4A5C6A;
+            color: #CCD0CE;
+            border-color: #4A5C6A;
+            box-shadow: 0 4px 15px rgba(74, 92, 106, 0.3);
         }
         .tab-pane {
             display: none;
@@ -416,15 +419,15 @@
 
         /* ===== أداة المسمى الميداني ===== */
         .field-tool-box {
-            background: rgba(20, 16, 14, 0.8);
-            border: 1px solid rgba(214, 65, 242, 0.25);
+            background: #11212D;
+            border: 1px solid #253745;
             border-radius: 20px;
             padding: 2rem;
             margin-top: 1.5rem;
             text-align: center;
         }
         .field-tool-box h3 {
-            color: #e3b295;
+            color: #CCD0CE;
             font-size: 1.3rem;
             margin-bottom: 1rem;
             display: flex;
@@ -433,11 +436,11 @@
             gap: 10px;
         }
         .field-tool-box input {
-            background: rgba(255, 255, 255, 0.06);
-            border: 1px solid rgba(214, 65, 242, 0.3);
+            background: #06141B;
+            border: 1px solid #253745;
             border-radius: 12px;
             padding: 0.8rem 1.2rem;
-            color: #fff;
+            color: #CCD0CE;
             font-family: 'Tajawal', sans-serif;
             font-size: 1rem;
             width: 100%;
@@ -447,18 +450,18 @@
         }
         .field-tool-box input:focus {
             outline: none;
-            border-color: #d641f2;
-            box-shadow: 0 0 15px rgba(214, 65, 242, 0.2);
+            border-color: #4A5C6A;
+            box-shadow: 0 0 15px rgba(74, 92, 106, 0.2);
         }
         .field-tool-box .result-badge {
-            background: rgba(214, 65, 242, 0.15);
-            border: 1px solid #d641f2;
+            background: #253745;
+            border: 1px solid #4A5C6A;
             padding: 1rem;
             border-radius: 16px;
             margin-top: 1rem;
             font-size: 1.1rem;
             font-weight: 800;
-            color: #fff;
+            color: #CCD0CE;
             display: none;
         }
 
@@ -470,8 +473,8 @@
             margin-top: 15px;
         }
         .item-card {
-            background: rgba(20, 16, 14, 0.75);
-            border: 1px solid rgba(214, 65, 242, 0.12);
+            background: #11212D;
+            border: 1px solid #253745;
             border-radius: 16px;
             padding: 16px 18px;
             transition: 0.3s;
@@ -480,9 +483,9 @@
         }
         .item-card:hover {
             transform: translateY(-4px);
-            border-color: rgba(214, 65, 242, 0.3);
-            box-shadow: 0 10px 25px rgba(214, 65, 242, 0.06);
-            background: rgba(30, 24, 20, 0.85);
+            border-color: #4A5C6A;
+            box-shadow: 0 10px 25px rgba(6, 20, 27, 0.3);
+            background: #253745;
         }
         .item-card::before {
             content: '';
@@ -491,35 +494,36 @@
             right: 0;
             width: 3px;
             height: 100%;
-            background: linear-gradient(180deg, #d641f2, #a9614a, #d641f2);
+            background: linear-gradient(180deg, #4A5C6A, #253745, #4A5C6A);
             border-radius: 0 3px 3px 0;
-            opacity: 0.5;
+            opacity: 0.7;
         }
         .item-card .red-badge {
             display: inline-block;
-            background: linear-gradient(145deg, #d641f2, #a9614a);
-            color: #fff;
+            background: #253745;
+            color: #CCD0CE;
             font-weight: 800;
             font-size: 0.7rem;
             padding: 2px 12px;
             border-radius: 30px;
+            border: 1px solid #4A5C6A;
         }
         .item-card .title {
-            color: #f1f5f9;
+            color: #CCD0CE;
             font-size: 1.05rem;
             font-weight: 700;
             margin-top: 4px;
         }
         .item-card .amount {
-            color: #d641f2;
+            color: #CCD0CE;
             font-size: 1.2rem;
             font-weight: 900;
             margin-top: 6px;
             padding-top: 6px;
-            border-top: 1px dashed rgba(214, 65, 242, 0.12);
+            border-top: 1px dashed rgba(74, 92, 106, 0.3);
         }
         .item-card .note {
-            color: #94a3b8;
+            color: #9BA8AB;
             font-size: 0.8rem;
             margin-top: 5px;
         }
@@ -530,12 +534,12 @@
             z-index: 1;
             text-align: center;
             padding: 2.5rem;
-            border-top: 1px solid rgba(255, 255, 255, 0.04);
-            color: #64748b;
+            border-top: 1px solid rgba(74, 92, 106, 0.2);
+            color: #9BA8AB;
             font-size: 0.9rem;
         }
-        .footer a { color: #d6b5f2; text-decoration: none; }
-        .footer a:hover { color: #d641f2; text-decoration: underline; }
+        .footer a { color: #CCD0CE; text-decoration: none; }
+        .footer a:hover { color: #4A5C6A; text-decoration: underline; }
 
         @media (max-width: 768px) {
             .navbar { padding: 0.6rem 1rem; }
@@ -642,7 +646,7 @@
     <script>
         // HTML القوانين المعتمدة
         const sharedLawsHtml = `
-            <h3 style="color:#e3b295;font-size:1.3rem;margin:1.5rem 0 1rem;border-right:4px solid #d641f2;padding-right:12px;">
+            <h3 style="color:#CCD0CE;font-size:1.3rem;margin:1.5rem 0 1rem;border-right:4px solid #4A5C6A;padding-right:12px;">
                 <i class="fas fa-book-open"></i> القوانين واللوائح المعتمدة للقطاع
             </h3>
             <div class="grid-2col">
@@ -657,7 +661,7 @@
 
         // HTML المكافآت المعتمدة
         const sharedRewardsHtml = `
-            <h3 style="color:#e3b295;font-size:1.3rem;margin:1.5rem 0 1rem;border-right:4px solid #d641f2;padding-right:12px;">
+            <h3 style="color:#CCD0CE;font-size:1.3rem;margin:1.5rem 0 1rem;border-right:4px solid #4A5C6A;padding-right:12px;">
                 <i class="fas fa-gift"></i> نظام المكافآت والحوافز للقطاع
             </h3>
             <div class="grid-2col">
@@ -749,14 +753,14 @@
 
                 <!-- تبويب التعريف -->
                 <div class="tab-pane active" id="tabPane_about">
-                    <p style="color:#cbd5e1;line-height:2;font-size:1.05rem;margin-bottom:1rem;">${desc}</p>
+                    <p style="color:#9BA8AB;line-height:2;font-size:1.05rem;margin-bottom:1rem;">${desc}</p>
                 </div>
 
                 <!-- تبويب المسمى الميداني -->
                 <div class="tab-pane" id="tabPane_tool">
                     <div class="field-tool-box">
                         <h3><i class="fas fa-id-badge"></i> أداة المسمى الميداني</h3>
-                        <p style="color:#94a3b8;font-size:0.9rem;margin-bottom:1rem;">أدخل رتبتك أو اسمك الميداني للحصول على المسمى المعتمد:</p>
+                        <p style="color:#9BA8AB;font-size:0.9rem;margin-bottom:1rem;">أدخل رتبتك أو اسمك الميداني للحصول على المسمى المعتمد:</p>
                         <input type="text" id="fieldNameInput_${typeKey}" placeholder="أدخل اسمك أو رتبتك..." oninput="generateFieldTitle('${typeKey}', '${prefix}')">
                         <div class="result-badge" id="fieldResult_${typeKey}">المسمى الميداني: -</div>
                     </div>
