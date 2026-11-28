@@ -801,7 +801,10 @@
                             ${Array.from({length: 30}, (_, i) => `<option value="${i+1}">${i+1}</option>`).join('')}
                         </select>
 
-                        <div class="result-badge" id="fieldResult_${typeKey}" style="display:none;background:#253745;border:1px solid #4A5C6A;color:#CCD0CE;padding:1rem;border-radius:16px;margin-top:1rem;font-weight:800;">المسمى الميداني: -</div>
+                        <div class="result-badge" id="fieldResult_${typeKey}" style="display:none;background:#253745;border:1px solid #4A5C6A;color:#CCD0CE;padding:1rem;border-radius:16px;margin-top:1rem;font-weight:800;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;">
+                            <span id="resultText_${typeKey}">المسمى الميداني: -</span>
+                            <button onclick="copyFieldTitle('${typeKey}')" style="background:#4A5C6A;border:none;color:#CCD0CE;padding:0.4rem 1rem;border-radius:8px;cursor:pointer;font-family:'Tajawal',sans-serif;font-weight:700;transition:0.3s;"><i class="fas fa-copy"></i> نسخ</button>
+                        </div>
                     </div>
                 </div>
 
@@ -824,13 +827,32 @@
             const unit = document.getElementById(`fieldUnitSelect_${typeKey}`).value;
             const num = document.getElementById(`fieldNumberSelect_${typeKey}`).value;
             const resEl = document.getElementById(`fieldResult_${typeKey}`);
+            const textEl = document.getElementById(`resultText_${typeKey}`);
 
             if (name && unit && num) {
-                resEl.textContent = `${name}[${unit} ${num}]`;
-                resEl.style.display = 'block';
+                const finalStr = `${name}[${unit} ${num}]`;
+                textEl.textContent = finalStr;
+                resEl.style.display = 'flex';
             } else {
                 resEl.style.display = 'none';
             }
+        }
+
+        function copyFieldTitle(typeKey) {
+            const textEl = document.getElementById(`resultText_${typeKey}`);
+            const textToCopy = textEl.textContent;
+            navigator.clipboard.writeText(textToCopy).then(() => {
+                const btn = event.target.closest('button');
+                const originalHTML = btn.innerHTML;
+                btn.innerHTML = '<i class="fas fa-check"></i> تم النسخ!';
+                btn.style.background = '#11212D';
+                setTimeout(() => {
+                    btn.innerHTML = originalHTML;
+                    btn.style.background = '#4A5C6A';
+                }, 2000);
+            }).catch(err => {
+                console.error('فشل النسخ:', err);
+            });
         }
 
         function goHome(skipUrlUpdate) {
