@@ -784,9 +784,24 @@
                 <div class="tab-pane" id="tabPane_tool">
                     <div class="field-tool-box">
                         <h3><i class="fas fa-id-badge"></i> أداة المسمى الميداني</h3>
-                        <p style="color:#9BA8AB;font-size:0.9rem;margin-bottom:1rem;">أدخل رتبتك أو اسمك الميداني للحصول على المسمى المعتمد:</p>
-                        <input type="text" id="fieldNameInput_${typeKey}" placeholder="أدخل اسمك أو رتبتك..." oninput="generateFieldTitle('${typeKey}', '${prefix}')">
-                        <div class="result-badge" id="fieldResult_${typeKey}">المسمى الميداني: -</div>
+                        <p style="color:#9BA8AB;font-size:0.9rem;margin-bottom:1rem;">أدخل البيانات لتوليد مسماك الميداني:</p>
+                        
+                        <input type="text" id="fieldNameInput_${typeKey}" placeholder="اسمك أو كودك (مثال: E-001)" oninput="updateFieldTitle('${typeKey}')">
+                        
+                        <select id="fieldUnitSelect_${typeKey}" onchange="updateFieldTitle('${typeKey}')" style="background:#06141B;color:#CCD0CE;border:1px solid #253745;padding:0.8rem;border-radius:12px;width:100%;max-width:400px;margin-bottom:1rem;font-family:'Tajawal',sans-serif;">
+                            <option value="">اختر الوحدة...</option>
+                            ${typeKey === 'ems' ? 
+                                '<option value="لام">لام</option><option value="سين">سين</option><option value="باء">باء</option><option value="مركز العمليات">مركز العمليات</option><option value="نائب مركز العمليات">نائب مركز العمليات</option><option value="مشرف ميداني">مشرف ميداني</option><option value="مشرف عام">مشرف عام</option><option value="دعم جوي">دعم جوي</option><option value="قيادة">قيادة</option>' :
+                                '<option value="لام">لام</option><option value="سين">سين</option><option value="باء">باء</option><option value="مركز العمليات">مركز العمليات</option><option value="نائب مركز العمليات">نائب مركز العمليات</option><option value="مشرف ميداني">مشرف ميداني</option><option value="مشرف عام">مشرف عام</option><option value="مسؤولين الكراج">مسؤولين الكراج</option>'
+                            }
+                        </select>
+
+                        <select id="fieldNumberSelect_${typeKey}" onchange="updateFieldTitle('${typeKey}')" style="background:#06141B;color:#CCD0CE;border:1px solid #253745;padding:0.8rem;border-radius:12px;width:100%;max-width:400px;margin-bottom:1rem;font-family:'Tajawal',sans-serif;">
+                            <option value="">اختر رقم الوحدة...</option>
+                            ${Array.from({length: 30}, (_, i) => `<option value="${i+1}">${i+1}</option>`).join('')}
+                        </select>
+
+                        <div class="result-badge" id="fieldResult_${typeKey}" style="display:none;background:#253745;border:1px solid #4A5C6A;color:#CCD0CE;padding:1rem;border-radius:16px;margin-top:1rem;font-weight:800;">المسمى الميداني: -</div>
                     </div>
                 </div>
 
@@ -804,11 +819,14 @@
             window.scrollTo({ top: 0, behavior: 'smooth' });
         }
 
-        function generateFieldTitle(typeKey, prefix) {
-            const val = document.getElementById(`fieldNameInput_${typeKey}`).value.trim();
+        function updateFieldTitle(typeKey) {
+            const name = document.getElementById(`fieldNameInput_${typeKey}`).value.trim();
+            const unit = document.getElementById(`fieldUnitSelect_${typeKey}`).value;
+            const num = document.getElementById(`fieldNumberSelect_${typeKey}`).value;
             const resEl = document.getElementById(`fieldResult_${typeKey}`);
-            if (val) {
-                resEl.textContent = `المسمى الميداني المعتمد: ${prefix} ${val}`;
+
+            if (name && unit && num) {
+                resEl.textContent = `${name}[${unit} ${num}]`;
                 resEl.style.display = 'block';
             } else {
                 resEl.style.display = 'none';
