@@ -647,7 +647,7 @@
         // HTML القوانين المعتمدة
         const sharedLawsHtml = `
             <h3 style="color:#CCD0CE;font-size:1.3rem;margin:1.5rem 0 1rem;border-right:4px solid #4A5C6A;padding-right:12px;">
-                <i class="fas fa-book-open"></i> القوانين واللوائح المعتمدة للقطاع
+                <i class="fas fa-book-open"></i> القوانين واللوائح المعتمدة للقطاع (30 قانوناً أساسياً)
             </h3>
             <div class="grid-2col">
                 <div class="item-card"><span class="red-badge">#01</span><div class="title"><i class="fas fa-car"></i> إهمال المركبة الرسمية</div><div class="amount"><i class="fas fa-coins"></i> 500,000 ريال</div></div>
@@ -656,6 +656,30 @@
                 <div class="item-card"><span class="red-badge">#04</span><div class="title"><i class="fas fa-comment-slash"></i> السب أو الألفاظ غير اللائقة</div><div class="amount"><i class="fas fa-user-slash"></i> فصل + منع توظيف</div></div>
                 <div class="item-card"><span class="red-badge">#05</span><div class="title"><i class="fas fa-exclamation-triangle"></i> عدم احترام المشرفين والقادة</div><div class="amount"><i class="fas fa-coins"></i> 750,000 ريال + إنذار نهائي</div></div>
                 <div class="item-card"><span class="red-badge">#06</span><div class="title"><i class="fas fa-theater-masks"></i> الاستهبال الميداني</div><div class="amount"><i class="fas fa-coins"></i> 1,000,000 ريال + فصل</div></div>
+                <div class="item-card"><span class="red-badge">#07</span><div class="title"><i class="fas fa-shield-alt"></i> إساءة استخدام الصلاحيات</div><div class="amount"><i class="fas fa-coins"></i> 1,500,000 ريال + إنذار</div></div>
+                <div class="item-card"><span class="red-badge">#08</span><div class="title"><i class="fas fa-clock"></i> التأخر عن الحضور الميداني</div><div class="amount"><i class="fas fa-coins"></i> 250,000 ريال</div></div>
+                <div class="item-card"><span class="red-badge">#09</span><div class="title"><i class="fas fa-door-open"></i> ترك النوبتجية دون استئذان</div><div class="amount"><i class="fas fa-coins"></i> 1,000,000 ريال + كسر رتبة</div></div>
+                <div class="item-card"><span class="red-badge">#10</span><div class="title"><i class="fas fa-user-secret"></i> افشاء أسرار العمل والقطاع</div><div class="amount"><i class="fas fa-user-slash"></i> فصل نهائي فوري</div></div>
+                <div class="item-card"><span class="red-badge">#11</span><div class="title"><i class="fas fa-handshake"></i> قبول رشوة أو هدايا غير قانونية</div><div class="amount"><i class="fas fa-user-slash"></i> فصل + تشهير وملاحقة</div></div>
+                <div class="item-card"><span class="red-badge">#12</span><div class="title"><i class="fas fa-tshirt"></i> عدم الالتزام بالزي الرسمي</div><div class="amount"><i class="fas fa-coins"></i> 300,000 ريال</div></div>
+                <div class="item-card"><span class="red-badge">#13</span><div class="title"><i class="fas fa-id-card"></i> عدم حمل الهوية الرسمية</div><div class="amount"><i class="fas fa-coins"></i> 200,000 ريال</div></div>
+                <div class="item-card"><span class="red-badge">#14</span><div class="title"><i class="fas fa-road"></i> القيادة المتهورة بالمركبة الرسمية</div><div class="amount"><i class="fas fa-coins"></i> 800,000 ريال + سحب رخصة</div></div>
+                <div class="item-card"><span class="red-badge">#15</span><div class="title"><i class="fas fa-parking"></i> الوقوف الخاطئ للمركبة</div><div class="amount"><i class="fas fa-coins"></i> 150,000 ريال</div></div>
+                <div class="item-card"><span class="red-badge">#16</span><div class="title"><i class="fas fa-users-slash"></i> إثارة المشاحنات بين الزملاء</div><div class="amount"><i class="fas fa-coins"></i> 600,000 ريال + إنذار</div></div>
+                <div class="item-card"><span class="red-badge">#17</span><div class="title"><i class="fas fa-bullhorn"></i> مقاطعة النداءات الرسمية</div><div class="amount"><i class="fas fa-coins"></i> 400,000 ريال</div></div>
+                <div class="item-card"><span class="red-badge">#18</span><div class="title"><i class="fas fa-bed"></i> النوم أثناء أوقات العمل</div><div class="amount"><i class="fas fa-coins"></i> 1,000,000 ريال + إنذار</div></div>
+                <div class="item-card"><span class="red-badge">#19</span><div class="title"><i class="fas fa-phone-slash"></i> تجاهل بلاغات العمل الميداني</div><div class="amount"><i class="fas fa-coins"></i> 1,200,000 ريال + كسر رتبة</div></div>
+                <div class="item-card"><span class="red-badge">#20</span><div class="title"><i class="fas fa-tools"></i> العبث بمعدات وأجهزة القطاع</div><div class="amount"><i class="fas fa-coins"></i> 1,500,000 ريال + تعويض</div></div>
+                <div class="item-card"><span class="red-badge">#21</span><div class="title"><i class="fas fa-graduation-cap"></i> التخلف عن الدورات الإجبارية</div><div class="amount"><i class="fas fa-coins"></i> 500,000 ريال</div></div>
+                <div class="item-card"><span class="red-badge">#22</span><div class="title"><i class="fas fa-file-invoice"></i> تقديم تقارير ميدانية كاذبة</div><div class="amount"><i class="fas fa-coins"></i> 2,000,000 ريال + فصل</div></div>
+                <div class="item-card"><span class="red-badge">#23</span><div class="title"><i class="fas fa-smoking"></i> التدخين في المواقع المحظورة</div><div class="amount"><i class="fas fa-coins"></i> 300,000 ريال</div></div>
+                <div class="item-card"><span class="red-badge">#24</span><div class="title"><i class="fas fa-mobile-alt"></i> استخدام الجوال في مواقف حرجة</div><div class="amount"><i class="fas fa-coins"></i> 400,000 ريال</div></div>
+                <div class="item-card"><span class="red-badge">#25</span><div class="title"><i class="fas fa-walking"></i> مغادرة موقع الحدث دون إذن</div><div class="amount"><i class="fas fa-coins"></i> 900,000 ريال</div></div>
+                <div class="item-card"><span class="red-badge">#26</span><div class="title"><i class="fas fa-hand-paper"></i> رفض تنفيذ الأوامر المشروعة</div><div class="amount"><i class="fas fa-coins"></i> 1,500,000 ريال + إنذار نهائي</div></div>
+                <div class="item-card"><span class="red-badge">#27</span><div class="title"><i class="fas fa-heartbeat"></i> التهاون في إسعاف الحالات الطارئة</div><div class="amount"><i class="fas fa-user-slash"></i> فصل فوري + تحقيق جنائي</div></div>
+                <div class="item-card"><span class="red-badge">#28</span><div class="title"><i class="fas fa-car-crash"></i> التسبب بحادث نتيجة إهمال جسيم</div><div class="amount"><i class="fas fa-coins"></i> 1,000,000 ريال + تحمل الإصلاح</div></div>
+                <div class="item-card"><span class="red-badge">#29</span><div class="title"><i class="fas fa-globe"></i> نشر صور أو فيديو سري عبر الإنترنت</div><div class="amount"><i class="fas fa-user-slash"></i> فصل فوري نهائي</div></div>
+                <div class="item-card"><span class="red-badge">#30</span><div class="title"><i class="fas fa-balance-scale"></i> تكرار المخالفات المنسوبة</div><div class="amount"><i class="fas fa-user-slash"></i> مضاعفة الجزاء أو الفصل</div></div>
             </div>
         `;
 
