@@ -11,7 +11,7 @@
     <title>الاختبارات - الأكاديمية الذكية</title>
     <meta name="description" content="اختبارات الهلال الأحمر لمقاطعة العامرية: التوظيف، مركز العمليات، المشرف الميداني، والمشرف العام — تصحيح فوري ومراجعة الإجابات." />
     <meta name="robots" content="noindex, follow" />
-    <meta name="theme-color" content="#0d0d0d" />
+    <meta name="theme-color" content="#06141B" />
     <link rel="icon" type="image/png" href="logo.png" />
     <link rel="apple-touch-icon" href="logo.png" />
     <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;700;800;900&display=swap" rel="stylesheet" />
@@ -20,13 +20,13 @@
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body {
             font-family: 'Tajawal', sans-serif; letter-spacing: -0.2px;
-            background: #0d0d0d;
-            color: #f5f5f5;
+            background: #06141B;
+            color: #CCD0CE;
             min-height: 100vh;
             background-image:
-                radial-gradient(ellipse at 75% 5%, rgba(224, 181, 146, 0.16) 0%, transparent 50%),
-                radial-gradient(ellipse at 25% 95%, rgba(136, 136, 136, 0.28) 0%, transparent 55%),
-                linear-gradient(145deg, #0d0d0d 0%, #1a110e 45%, #0d0d0d 100%);
+                radial-gradient(ellipse at 75% 5%, rgba(155, 168, 171, 0.16) 0%, transparent 50%),
+                radial-gradient(ellipse at 25% 95%, rgba(74, 92, 106, 0.28) 0%, transparent 55%),
+                linear-gradient(145deg, #06141B 0%, #0d1c26 45%, #06141B 100%);
             background-attachment: fixed;
         }
         a { text-decoration: none; color: inherit; }
@@ -36,27 +36,27 @@
             position: sticky; top: 0; z-index: 20;
             display: flex; align-items: center; justify-content: space-between; gap: 1rem;
             padding: 0.85rem clamp(1rem, 4vw, 2.5rem);
-            background: rgba(13, 13, 13, 0.82);
+            background: rgba(6, 20, 27, 0.82);
             backdrop-filter: blur(14px);
-            border-bottom: 1px solid rgba(224, 181, 146, 0.08);
+            border-bottom: 1px solid rgba(155, 168, 171, 0.08);
         }
         .brand { display: flex; align-items: center; gap: 0.6rem; font-weight: 800; font-size: 1rem; }
         .brand img { width: 40px; height: 40px; border-radius: 50%; }
         .topbar .back {
             display: inline-flex; align-items: center; gap: 0.4rem;
-            font-size: 0.88rem; color: #e0b592; font-weight: 700;
+            font-size: 0.88rem; color: #CCD0CE; font-weight: 700;
             padding: 0.5rem 0.85rem; border-radius: 10px;
-            border: 1px solid rgba(224, 181, 146, 0.16);
-            background: rgba(224, 181, 146, 0.04);
+            border: 1px solid rgba(155, 168, 171, 0.16);
+            background: rgba(155, 168, 171, 0.04);
             transition: 0.25s;
         }
-        .topbar .back:hover { background: rgba(224, 181, 146, 0.12); }
+        .topbar .back:hover { background: rgba(155, 168, 171, 0.12); }
 
         main { max-width: 860px; margin: 0 auto; padding: clamp(1.2rem, 4vw, 2.6rem) clamp(0.9rem, 4vw, 2rem) 4rem; }
 
         .card {
             background: rgba(255, 255, 255, 0.035);
-            border: 1px solid rgba(224, 181, 146, 0.08);
+            border: 1px solid rgba(155, 168, 171, 0.08);
             border-radius: 22px;
             padding: clamp(1.15rem, 3vw, 2rem);
             box-shadow: 0 16px 45px rgba(0, 0, 0, 0.35);
@@ -64,13 +64,13 @@
 
         h1 { font-size: clamp(1.35rem, 4vw, 1.9rem); font-weight: 900; line-height: 1.5; }
         h2 { font-size: clamp(1.1rem, 3vw, 1.35rem); font-weight: 800; }
-        .muted { color: #94a3b8; font-size: 0.92rem; line-height: 2; font-weight: 500; }
+        .muted { color: #9BA8AB; font-size: 0.92rem; line-height: 2; font-weight: 500; }
 
         .quiz-icon {
             width: 60px; height: 60px; border-radius: 18px;
-            display: grid; place-items: center; font-size: 1.5rem; color: #e0b592;
-            background: rgba(224, 181, 146, 0.08);
-            border: 1px solid rgba(224, 181, 146, 0.14);
+            display: grid; place-items: center; font-size: 1.5rem; color: #CCD0CE;
+            background: rgba(155, 168, 171, 0.08);
+            border: 1px solid rgba(155, 168, 171, 0.14);
             margin-bottom: 0.9rem;
         }
 
@@ -80,55 +80,55 @@
             display: flex; align-items: center; gap: 1rem;
             padding: 1.1rem 1.25rem; border-radius: 18px;
             background: rgba(255, 255, 255, 0.03);
-            border: 1px solid rgba(224, 181, 146, 0.08);
+            border: 1px solid rgba(155, 168, 171, 0.08);
             transition: 0.3s;
         }
-        .quiz-item:hover { background: rgba(255, 255, 255, 0.06); border-color: rgba(224, 181, 146, 0.2); transform: translateY(-2px); }
-        .quiz-item .qi-icon { font-size: 1.4rem; color: #e0b592; width: 44px; text-align: center; }
+        .quiz-item:hover { background: rgba(255, 255, 255, 0.06); border-color: rgba(155, 168, 171, 0.2); transform: translateY(-2px); }
+        .quiz-item .qi-icon { font-size: 1.4rem; color: #CCD0CE; width: 44px; text-align: center; }
         .quiz-item .qi-body { flex: 1; }
         .quiz-item .qi-title { font-weight: 800; font-size: 1.05rem; }
-        .quiz-item .qi-meta { color: #8a8a8a; font-size: 0.82rem; margin-top: 0.2rem; }
-        .quiz-item .qi-arrow { color: #e0b592; opacity: 0.7; }
+        .quiz-item .qi-meta { color: #9BA8AB; font-size: 0.82rem; margin-top: 0.2rem; }
+        .quiz-item .qi-arrow { color: #CCD0CE; opacity: 0.7; }
 
         /* ===== شارات المعلومات ===== */
         .chips { display: flex; flex-wrap: wrap; gap: 0.55rem; margin: 1.2rem 0 1.4rem; }
         .chip {
             display: inline-flex; align-items: center; gap: 0.4rem;
-            font-size: 0.82rem; font-weight: 700; color: #cbb5a4;
-            background: rgba(224, 181, 146, 0.06);
-            border: 1px solid rgba(224, 181, 146, 0.12);
+            font-size: 0.82rem; font-weight: 700; color: #9BA8AB;
+            background: rgba(155, 168, 171, 0.06);
+            border: 1px solid rgba(155, 168, 171, 0.12);
             padding: 0.35rem 0.75rem; border-radius: 999px;
         }
 
         /* ===== النموذج ===== */
         .fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 0.9rem; margin-bottom: 1.4rem; }
         .field { display: flex; flex-direction: column; gap: 0.35rem; }
-        .field label { font-size: 0.85rem; font-weight: 700; color: #cbb5a4; }
+        .field label { font-size: 0.85rem; font-weight: 700; color: #9BA8AB; }
         .field input {
-            font-family: inherit; font-size: 0.95rem; color: #f5f5f5;
+            font-family: inherit; font-size: 0.95rem; color: #CCD0CE;
             background: rgba(0, 0, 0, 0.35);
-            border: 1px solid rgba(224, 181, 146, 0.14);
+            border: 1px solid rgba(155, 168, 171, 0.14);
             border-radius: 10px; padding: 0.6rem 0.8rem;
             transition: 0.25s;
         }
-        .field input:focus { outline: none; border-color: #d18b68; background: rgba(0, 0, 0, 0.5); }
+        .field input:focus { outline: none; border-color: #4A5C6A; background: rgba(0, 0, 0, 0.5); }
         .field input:user-invalid { border-color: #e2574c; }
 
         .btn {
             font-family: inherit; font-weight: 800; font-size: 0.98rem;
             display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
             padding: 0.75rem 1.4rem; border: none; border-radius: 12px; cursor: pointer;
-            background: linear-gradient(135deg, #888888, #d18b68);
-            color: #fff; transition: 0.25s;
+            background: linear-gradient(135deg, #4A5C6A, #4A5C6A);
+            color: #CCD0CE; transition: 0.25s;
         }
         .btn:hover { filter: brightness(1.1); transform: translateY(-1px); }
         .btn:disabled { opacity: 0.45; cursor: not-allowed; transform: none; }
         .btn-ghost {
             background: rgba(255, 255, 255, 0.05);
-            border: 1px solid rgba(224, 181, 146, 0.16);
-            color: #e0b592;
+            border: 1px solid rgba(155, 168, 171, 0.16);
+            color: #CCD0CE;
         }
-        .btn-ghost:hover { background: rgba(224, 181, 146, 0.1); }
+        .btn-ghost:hover { background: rgba(155, 168, 171, 0.1); }
         .btn-row { display: flex; flex-wrap: wrap; gap: 0.7rem; }
 
         /* ===== شريط التقدم ===== */
@@ -139,49 +139,49 @@
         .timer {
             display: inline-flex; align-items: center; gap: 0.4rem;
             font-variant-numeric: tabular-nums; font-weight: 800;
-            color: #e0b592; padding: 0.3rem 0.7rem; border-radius: 999px;
-            background: rgba(224, 181, 146, 0.07); border: 1px solid rgba(224, 181, 146, 0.14);
+            color: #CCD0CE; padding: 0.3rem 0.7rem; border-radius: 999px;
+            background: rgba(155, 168, 171, 0.07); border: 1px solid rgba(155, 168, 171, 0.14);
         }
         .timer.warn { color: #ffb4a2; border-color: rgba(255, 120, 100, 0.4); background: rgba(255, 80, 60, 0.1); }
         .progress-track { height: 6px; border-radius: 999px; background: rgba(255, 255, 255, 0.07); overflow: hidden; margin-bottom: 1.3rem; }
-        .progress-fill { height: 100%; width: 0; border-radius: 999px; background: linear-gradient(90deg, #888888, #e0b592); transition: width 0.35s ease; }
+        .progress-fill { height: 100%; width: 0; border-radius: 999px; background: linear-gradient(90deg, #4A5C6A, #CCD0CE); transition: width 0.35s ease; }
 
         /* ===== السؤال ===== */
         .q-text { font-size: clamp(1.02rem, 2.7vw, 1.18rem); font-weight: 800; line-height: 1.9; margin-bottom: 1.2rem; }
-        .q-index { color: #d18b68; font-weight: 900; margin-left: 0.35rem; }
+        .q-index { color: #4A5C6A; font-weight: 900; margin-left: 0.35rem; }
         .options { display: grid; gap: 0.65rem; }
         .option {
             display: flex; align-items: flex-start; gap: 0.7rem;
             width: 100%; text-align: right; font-family: inherit; cursor: pointer;
             background: rgba(255, 255, 255, 0.03);
-            border: 1px solid rgba(224, 181, 146, 0.1);
+            border: 1px solid rgba(155, 168, 171, 0.1);
             border-radius: 14px; padding: 0.85rem 1rem;
-            color: #e8e8e8; font-size: 0.96rem; line-height: 1.8; font-weight: 500;
+            color: #CCD0CE; font-size: 0.96rem; line-height: 1.8; font-weight: 500;
             transition: 0.2s;
         }
-        .option:hover { background: rgba(255, 255, 255, 0.06); border-color: rgba(224, 181, 146, 0.22); }
+        .option:hover { background: rgba(255, 255, 255, 0.06); border-color: rgba(155, 168, 171, 0.22); }
         .option .key {
             flex: 0 0 26px; height: 26px; border-radius: 8px;
             display: grid; place-items: center; font-size: 0.8rem; font-weight: 900;
-            background: rgba(224, 181, 146, 0.1); color: #e0b592;
+            background: rgba(155, 168, 171, 0.1); color: #CCD0CE;
         }
         .option[aria-pressed="true"] {
-            background: rgba(209, 139, 104, 0.16);
-            border-color: #d18b68;
-            box-shadow: 0 6px 20px rgba(136, 136, 136, 0.18);
+            background: rgba(74, 92, 106, 0.16);
+            border-color: #4A5C6A;
+            box-shadow: 0 6px 20px rgba(74, 92, 106, 0.18);
         }
-        .option[aria-pressed="true"] .key { background: #d18b68; color: #150d0a; }
+        .option[aria-pressed="true"] .key { background: #4A5C6A; color: #06141B; }
 
-        .q-nav { display: flex; flex-wrap: wrap; gap: 0.45rem; margin-top: 1.6rem; padding-top: 1.2rem; border-top: 1px solid rgba(224, 181, 146, 0.08); }
+        .q-nav { display: flex; flex-wrap: wrap; gap: 0.45rem; margin-top: 1.6rem; padding-top: 1.2rem; border-top: 1px solid rgba(155, 168, 171, 0.08); }
         .q-nav button {
             width: 38px; height: 38px; border-radius: 10px; cursor: pointer;
             font-family: inherit; font-weight: 800; font-size: 0.85rem;
-            background: rgba(255, 255, 255, 0.03); color: #94a3b8;
-            border: 1px solid rgba(224, 181, 146, 0.1);
+            background: rgba(255, 255, 255, 0.03); color: #9BA8AB;
+            border: 1px solid rgba(155, 168, 171, 0.1);
             transition: 0.2s;
         }
-        .q-nav button.done { color: #e0b592; border-color: rgba(224, 181, 146, 0.35); background: rgba(224, 181, 146, 0.08); }
-        .q-nav button.current { background: #d18b68; color: #150d0a; border-color: #d18b68; }
+        .q-nav button.done { color: #CCD0CE; border-color: rgba(155, 168, 171, 0.35); background: rgba(155, 168, 171, 0.08); }
+        .q-nav button.current { background: #4A5C6A; color: #06141B; border-color: #4A5C6A; }
 
         .exam-actions { display: flex; align-items: center; justify-content: space-between; gap: 0.7rem; margin-top: 1.4rem; flex-wrap: wrap; }
 
@@ -190,12 +190,12 @@
         .score-ring {
             width: 132px; height: 132px; border-radius: 50%;
             margin: 0 auto 1rem; display: grid; place-items: center;
-            background: conic-gradient(#d18b68 calc(var(--pct) * 1%), rgba(255, 255, 255, 0.07) 0);
+            background: conic-gradient(#4A5C6A calc(var(--pct) * 1%), rgba(255, 255, 255, 0.07) 0);
             position: relative;
         }
         .score-ring::after {
             content: ''; position: absolute; inset: 9px; border-radius: 50%;
-            background: #14100e;
+            background: #0e1d27;
         }
         .score-ring span { position: relative; z-index: 1; font-size: 1.7rem; font-weight: 900; }
         .verdict { font-size: 1.15rem; font-weight: 900; margin-bottom: 0.35rem; }
@@ -206,22 +206,22 @@
         .review-item {
             border-radius: 14px; padding: 0.9rem 1rem; font-size: 0.92rem; line-height: 1.9;
             background: rgba(255, 255, 255, 0.025);
-            border: 1px solid rgba(224, 181, 146, 0.08);
+            border: 1px solid rgba(155, 168, 171, 0.08);
             border-right: 3px solid #86e0a7;
         }
         .review-item.wrong { border-right-color: #ff9c8a; }
         .review-item .rq { font-weight: 800; margin-bottom: 0.35rem; }
-        .review-item .ra { color: #94a3b8; }
-        .review-item .ra b { color: #e0b592; font-weight: 700; }
+        .review-item .ra { color: #9BA8AB; }
+        .review-item .ra b { color: #CCD0CE; font-weight: 700; }
         .review-item .why { color: #8fa0b4; font-size: 0.87rem; margin-top: 0.35rem; }
-        .review-item .why i { color: #d18b68; }
+        .review-item .why i { color: #4A5C6A; }
 
         /* ===== مشاركة النتيجة ===== */
         .share-panel {
             margin-top: 0.4rem; padding: 1.1rem clamp(0.9rem, 3vw, 1.4rem);
             border-radius: 18px;
-            background: rgba(224, 181, 146, 0.045);
-            border: 1px solid rgba(224, 181, 146, 0.12);
+            background: rgba(155, 168, 171, 0.045);
+            border: 1px solid rgba(155, 168, 171, 0.12);
         }
         .share-title { font-size: 1.05rem; font-weight: 900; margin-bottom: 0.35rem; }
         .share-sub { font-size: 0.85rem; line-height: 1.9; margin-bottom: 1rem; }
@@ -229,19 +229,19 @@
         .image-wrap { margin-top: 1.2rem; display: grid; gap: 0.8rem; justify-items: center; }
         .image-wrap img {
             width: 100%; max-width: 340px; height: auto; display: block;
-            border-radius: 16px; border: 1px solid rgba(224, 181, 146, 0.18);
+            border-radius: 16px; border: 1px solid rgba(155, 168, 171, 0.18);
             box-shadow: 0 14px 40px rgba(0, 0, 0, 0.45);
         }
 
         .hidden { display: none !important; }
         .note-box {
-            font-size: 0.85rem; color: #94a3b8; line-height: 1.9;
-            background: rgba(209, 139, 104, 0.05);
-            border-right: 3px solid #d18b68; border-radius: 10px;
+            font-size: 0.85rem; color: #9BA8AB; line-height: 1.9;
+            background: rgba(74, 92, 106, 0.05);
+            border-right: 3px solid #4A5C6A; border-radius: 10px;
             padding: 0.7rem 0.9rem; margin-top: 1rem;
         }
         a:focus-visible, button:focus-visible, input:focus-visible {
-            outline: 2px solid #e0b592; outline-offset: 3px;
+            outline: 2px solid #CCD0CE; outline-offset: 3px;
         }
         @media (max-width: 520px) {
             .brand span { display: none; }
@@ -253,15 +253,21 @@
             .image-wrap .btn-row { display: grid; grid-template-columns: 1fr 1fr; width: 100%; }
         }
     </style>
+    <link rel="stylesheet" href="theme.css" />
 </head>
 <body>
 
 <header class="topbar">
-    <a class="brand" href="./">
+    <a class="brand" href="index.html">
         <img src="logo.png" alt="شعار مقاطعة العامرية" />
         <span>الأكاديمية الذكية</span>
     </a>
-    <a class="back" href="index.html?section=careers"><i class="fas fa-arrow-right"></i> الدورات</a>
+    <nav class="top-links" aria-label="التنقل الرئيسي">
+        <a href="index.html">الرئيسية</a>
+        <a href="index.html?section=careers">الدورات</a>
+        <a href="quiz.html" aria-current="page">الاختبارات</a>
+        <a href="rights.html">الحقوق</a>
+    </nav>
 </header>
 
 <main>
@@ -348,7 +354,7 @@
         </div>
 
         <div class="share-panel">
-            <h2 class="share-title"><i class="fas fa-share-nodes" style="color:#d18b68;"></i> شارك نتيجتك</h2>
+            <h2 class="share-title"><i class="fas fa-share-nodes" style="color:#4A5C6A;"></i> شارك نتيجتك</h2>
             <p class="muted share-sub">نسخة نص للإدارة في الديسكورد، أو بطاقة صورة تقدر تنزّلها أو تشاركها مباشرة — اختر اللي يناسبك.</p>
             <div class="btn-row share-actions">
                 <button type="button" class="btn btn-ghost" id="copyBtn"><i class="fas fa-copy"></i> نسخ كنص</button>
@@ -367,7 +373,7 @@
                 <a href="rights.html" style="color:#9aa6b2;text-decoration:none;">الحقوق</a>
             </p>
         </div>
-        <h2 style="margin-top:1.6rem;"><i class="fas fa-list-check" style="color:#d18b68;margin-left:0.4rem;"></i> مراجعة الإجابات</h2>
+        <h2 style="margin-top:1.6rem;"><i class="fas fa-list-check" style="color:#4A5C6A;margin-left:0.4rem;"></i> مراجعة الإجابات</h2>
         <div class="review" id="reviewList"></div>
     </section>
 </main>
@@ -469,7 +475,7 @@
 
         const best = store.get(quizId);
         el('bestNote').innerHTML = best && best.best != null
-            ? '<i class="fas fa-trophy" style="color:#e0b592"></i> أفضل نتيجة سابقة: <b style="color:#e0b592">' + best.best + '%</b> — عدد المحاولات: ' + (best.attempts || 1)
+            ? '<i class="fas fa-trophy" style="color:#CCD0CE"></i> أفضل نتيجة سابقة: <b style="color:#CCD0CE">' + best.best + '%</b> — عدد المحاولات: ' + (best.attempts || 1)
             : quiz.passNote;
         show('intro');
     }
@@ -783,21 +789,21 @@
         ctx.direction = 'rtl';
 
         /* الخلفية */
-        ctx.fillStyle = '#0d0d0d';
+        ctx.fillStyle = '#06141B';
         ctx.fillRect(0, 0, W, H);
         let g = ctx.createRadialGradient(W * 0.78, H * 0.03, 0, W * 0.78, H * 0.03, H * 0.7);
-        g.addColorStop(0, 'rgba(224,181,146,0.20)');
-        g.addColorStop(1, 'rgba(224,181,146,0)');
+        g.addColorStop(0, 'rgba(155, 168, 171,0.20)');
+        g.addColorStop(1, 'rgba(155, 168, 171,0)');
         ctx.fillStyle = g;
         ctx.fillRect(0, 0, W, H);
         g = ctx.createRadialGradient(W * 0.1, H * 0.99, 0, W * 0.1, H * 0.99, H * 0.65);
-        g.addColorStop(0, 'rgba(136, 136, 136,0.36)');
-        g.addColorStop(1, 'rgba(136, 136, 136,0)');
+        g.addColorStop(0, 'rgba(74, 92, 106,0.36)');
+        g.addColorStop(1, 'rgba(74, 92, 106,0)');
         ctx.fillStyle = g;
         ctx.fillRect(0, 0, W, H);
 
         /* الإطار */
-        ctx.strokeStyle = 'rgba(224,181,146,0.20)';
+        ctx.strokeStyle = 'rgba(155, 168, 171,0.20)';
         ctx.lineWidth = 3;
         roundRectPath(ctx, 34, 34, W - 68, H - 68, 52);
         ctx.stroke();
@@ -816,21 +822,21 @@
             ctx.restore();
             ctx.beginPath();
             ctx.arc(W / 2, cyL, lr, 0, Math.PI * 2);
-            ctx.strokeStyle = 'rgba(224,181,146,0.32)';
+            ctx.strokeStyle = 'rgba(155, 168, 171,0.32)';
             ctx.lineWidth = 2;
             ctx.stroke();
         } catch (e) {}
 
         /* الهوية */
-        ctx.fillStyle = '#f5f5f5';
+        ctx.fillStyle = '#CCD0CE';
         ctx.font = "900 46px " + FONT;
         ctx.fillText('الأكاديمية الذكية', W / 2, 252);
-        ctx.fillStyle = '#cbb5a4';
+        ctx.fillStyle = '#9BA8AB';
         ctx.font = "400 28px " + FONT;
         ctx.fillText('مقاطعة العامرية · الهلال الأحمر', W / 2, 296);
 
         /* عنوان الاختبار */
-        ctx.fillStyle = '#e0b592';
+        ctx.fillStyle = '#CCD0CE';
         ctx.font = "800 40px " + FONT;
         const titleLines = wrapText(ctx, quiz ? quiz.title : 'اختبار', W - 260).slice(0, 2);
         titleLines.forEach((l, i) => ctx.fillText(l, W / 2, 372 + i * 52));
@@ -850,10 +856,10 @@
             ctx.arc(W / 2, ccy, r, -Math.PI / 2, -Math.PI / 2 + (Math.PI * 2 * pct) / 100);
             ctx.stroke();
         }
-        ctx.fillStyle = '#f5f5f5';
+        ctx.fillStyle = '#CCD0CE';
         ctx.font = "900 104px " + FONT;
         ctx.fillText(pct + '%', W / 2, ccy + 36);
-        ctx.fillStyle = '#94a3b8';
+        ctx.fillStyle = '#9BA8AB';
         ctx.font = "500 32px " + FONT;
         ctx.fillText('إجابات صحيحة: ' + (lastResult ? lastResult.correct : 0) + ' من ' + (lastResult ? lastResult.total : 0), W / 2, ccy + r + 74);
 
@@ -875,19 +881,19 @@
         /* بيانات المتقدم */
         const iy = vy + vh + 84;
         const nm = (identity.name || '—');
-        ctx.fillStyle = '#f5f5f5';
+        ctx.fillStyle = '#CCD0CE';
         drawFit(ctx, nm, W - 260, 42, '800');
         ctx.fillText(nm, W / 2, iy);
-        ctx.fillStyle = '#cbb5a4';
+        ctx.fillStyle = '#9BA8AB';
         ctx.font = "600 29px " + FONT;
         ctx.fillText('ديسكورد: \u2066' + (identity.discord || '—') + '\u2069', W / 2, iy + 50);
         ctx.save();
         ctx.direction = 'ltr';
-        ctx.fillStyle = '#94a3b8';
+        ctx.fillStyle = '#9BA8AB';
         ctx.font = "500 26px " + FONT;
         ctx.fillText('ID: ' + (identity.discordId || '—'), W / 2, iy + 92);
         ctx.restore();
-        ctx.fillStyle = '#94a3b8';
+        ctx.fillStyle = '#9BA8AB';
         ctx.font = "500 26px " + FONT;
         const dateStr = new Date().toLocaleDateString('ar-EG', { year: 'numeric', month: 'long', day: 'numeric' });
         ctx.textAlign = 'right';
@@ -897,16 +903,16 @@
         ctx.textAlign = 'center';
 
         /* التذييل */
-        ctx.strokeStyle = 'rgba(224,181,146,0.14)';
+        ctx.strokeStyle = 'rgba(155, 168, 171,0.14)';
         ctx.lineWidth = 1;
         ctx.beginPath();
         ctx.moveTo(150, H - 178);
         ctx.lineTo(W - 150, H - 178);
         ctx.stroke();
-        ctx.fillStyle = '#e0b592';
+        ctx.fillStyle = '#CCD0CE';
         ctx.font = "800 30px " + FONT;
         ctx.fillText('discord.gg/rm8', W / 2, H - 124);
-        ctx.fillStyle = '#8a8a8a';
+        ctx.fillStyle = '#9BA8AB';
         ctx.font = "400 24px " + FONT;
         ctx.fillText('اختبارات الأكاديمية الذكية · مقاطعة العامرية', W / 2, H - 82);
 
