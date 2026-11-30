@@ -9,7 +9,7 @@
 موقع تعريفي وتدريبي (HTML/CSS/JS ثابت بدون أي أدوات بناء) يحتوي على:
 
 - الصفحة الرئيسية مع الأقسام: القوانين، التوظيف، الدورات، المكافآت
-- صفحات محتوى داخلية: `laws-content.html`، `job-content.html`، `careers-content.html`، `rewards-content.html`
+- صفحات محتوى داخلية: `job-content.html`، `careers-content.html`، `rewards-content.html` (القوانين الموحدة صارت داخل تبويب الصفحة الرئيسية فقط بعد حذف `laws-content.html`)
 - سلايدات الدورات: `guide.html`، `operations.html`، `supervisor.html`، `air-support.html`
 - الاختبارات الداخلية: `quiz.html` + بنك الأسئلة `quiz-data.js`
 - شعار المدينة: `logo.png` (ثابت، 256×256) و`logo.gif` (متحرك، يظهر مرة واحدة في واجهة الرئيسية)
