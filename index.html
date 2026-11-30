@@ -608,60 +608,6 @@
             box-shadow: 0 0 0 3px rgba(74, 92, 106, 0.18);
         }
 
-        /* ===== بطاقات القوانين والمكافآت ===== */
-        .grid-2col {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
-            gap: 0.85rem;
-            margin-top: 0.5rem;
-        }
-        .item-card {
-            position: relative;
-            background: #0e1d27;
-            border: 1px solid var(--line);
-            border-right: 2px solid var(--line-strong);
-            border-radius: 2px;
-            padding: 0.95rem 1.05rem;
-            transition: background 0.22s, border-color 0.22s, transform 0.22s;
-        }
-        .item-card:hover {
-            transform: translateY(-2px);
-            background: var(--panel);
-            border-color: var(--line-strong);
-            border-right-color: var(--ink);
-        }
-        .item-card .red-badge {
-            display: inline-block;
-            color: var(--line-strong);
-            font-size: 0.7rem;
-            font-weight: 800;
-            letter-spacing: 0.1em;
-            font-variant-numeric: tabular-nums;
-        }
-        .item-card .title {
-            color: var(--ink);
-            font-size: 0.98rem;
-            font-weight: 700;
-            line-height: 1.5;
-            margin-top: 0.2rem;
-        }
-        .item-card .title i { color: var(--line-strong); margin-left: 4px; font-size: 0.85rem; }
-        .item-card .amount {
-            color: var(--ink);
-            font-size: 1rem;
-            font-weight: 900;
-            margin-top: 0.6rem;
-            padding-top: 0.55rem;
-            border-top: 1px dashed rgba(74, 92, 106, 0.35);
-        }
-        .item-card .amount i { color: var(--line-strong); font-size: 0.85rem; margin-left: 4px; }
-        .item-card .note {
-            color: var(--muted);
-            font-size: 0.76rem;
-            line-height: 1.6;
-            margin-top: 0.35rem;
-        }
-
         /* ===== الفوتر ===== */
         .footer {
             position: relative;
@@ -718,7 +664,6 @@
             }
             .tab-btn { padding: 0.7rem 0.8rem; font-size: 0.84rem; }
             .field-tool-box { padding: 1.2rem 1rem; }
-            .grid-2col { grid-template-columns: 1fr; }
         }
         @media (prefers-reduced-motion: reduce) {
             *, *::before, *::after {
@@ -818,7 +763,7 @@
             <span class="highlight">مقاطعة العامرية</span>
         </h1>
         <p>
-            منصة مركزية شاملة للوظائف: الهلال الأحمر، كراج الميكانيك، الأمن العام، وأمن المنشآت (تشمل التعريف، المسمى الميداني، القوانين والمكافآت لكل قطاع).
+            منصة مركزية للوظائف: الهلال الأحمر، كراج الميكانيك، الأمن العام، وأمن المنشآت — لكل قطاع تعريفه بالوظيفة وأداة مسمّاه الميداني بمسمياته الخاصة.
         </p>
         <button class="cta-btn" onclick="document.querySelector('.sections-grid').scrollIntoView({ behavior: 'smooth' })">
             <i class="fas fa-arrow-down"></i> اختر القطاع الميداني
@@ -826,9 +771,9 @@
 
         <div class="hero-meta">
             <div><span class="k">04</span><span class="v">قطاعات ميدانية</span></div>
-            <div><span class="k">30</span><span class="v">قانوناً معتمداً</span></div>
-            <div><span class="k">04</span><span class="v">تبويبات لكل قطاع</span></div>
-            <div><span class="k">16</span><span class="v">مكافأة وحافزاً</span></div>
+            <div><span class="k">02</span><span class="v">تبويبات لكل قطاع</span></div>
+            <div><span class="k">04</span><span class="v">أدوات مسمى ميداني</span></div>
+            <div><span class="k">30</span><span class="v">رقم وحدة</span></div>
         </div>
     </section>
 
@@ -838,28 +783,28 @@
             <span class="num">01</span>
             <span class="icon">⛑️</span>
             <h3>الهلال الأحمر</h3>
-            <p>الإنقاذ الطبي والإسعافات الأولية، مع أداة المسمى الميداني والقوانين والمكافآت.</p>
+            <p>الإنقاذ الطبي والإسعافات الأولية، مع التعريف بالوظيفة وأداة المسمى الميداني.</p>
             <span class="card-foot"><span>دخول القطاع</span><span class="arrow">←</span></span>
         </a>
         <a class="section-card" href="index.html?section=mechanic" onclick="loadContent('mechanic'); return false;">
             <span class="num">02</span>
             <span class="icon">🔧</span>
             <h3>كراج الميكانيك</h3>
-            <p>صيانة مركبات المقاطعة والدعم الفني الميداني، مع المسمى الميداني والقوانين والمكافآت.</p>
+            <p>صيانة مركبات المقاطعة والدعم الفني الميداني، مع التعريف بالوظيفة وأداة المسمى الميداني.</p>
             <span class="card-foot"><span>دخول القطاع</span><span class="arrow">←</span></span>
         </a>
         <a class="section-card" href="index.html?section=police" onclick="loadContent('police'); return false;">
             <span class="num">03</span>
             <span class="icon">👮‍♂️</span>
             <h3>أمن العام</h3>
-            <p>حفظ الأمن والنظام العام وتطبيق الأنظمة، مع المسمى الميداني والقوانين والمكافآت.</p>
+            <p>حفظ الأمن والنظام العام وتطبيق الأنظمة، مع التعريف بالوظيفة وأداة المسمى الميداني.</p>
             <span class="card-foot"><span>دخول القطاع</span><span class="arrow">←</span></span>
         </a>
         <a class="section-card" href="index.html?section=facilities" onclick="loadContent('facilities'); return false;">
             <span class="num">04</span>
             <span class="icon">🏛️</span>
             <h3>أمن المنشآت</h3>
-            <p>حماية المرافق الحيوية والمواقع الحساسة، مع المسمى الميداني والقوانين والمكافآت.</p>
+            <p>حماية المرافق الحيوية والمواقع الحساسة، مع التعريف بالوظيفة وأداة المسمى الميداني.</p>
             <span class="card-foot"><span>دخول القطاع</span><span class="arrow">←</span></span>
         </a>
     </div>
@@ -880,58 +825,6 @@
 
     <!-- السكريبتات -->
     <script>
-        // HTML القوانين المعتمدة
-        const sharedLawsHtml = `
-            <h3 style="color:var(--ink);font-size:1.05rem;font-weight:800;margin:0 0 1rem;border-right:2px solid var(--line-strong);padding-right:10px;">
-                <i class="fas fa-book-open"></i> القوانين واللوائح المعتمدة للقطاع (30 قانوناً أساسياً)
-            </h3>
-            <div class="grid-2col">
-                <div class="item-card"><span class="red-badge">#01</span><div class="title"><i class="fas fa-car"></i> إهمال المركبة الرسمية</div><div class="amount"><i class="fas fa-coins"></i> 500,000 ريال</div></div>
-                <div class="item-card"><span class="red-badge">#02</span><div class="title"><i class="fas fa-radio"></i> إهمال الراديو والتواصل</div><div class="amount"><i class="fas fa-coins"></i> 500,000 ريال + كسر رتبة</div></div>
-                <div class="item-card"><span class="red-badge">#03</span><div class="title"><i class="fas fa-user-slash"></i> التهرب الوظيفي</div><div class="amount"><i class="fas fa-coins"></i> 2,000,000 ريال + إنذار أول</div></div>
-                <div class="item-card"><span class="red-badge">#04</span><div class="title"><i class="fas fa-comment-slash"></i> السب أو الألفاظ غير اللائقة</div><div class="amount"><i class="fas fa-user-slash"></i> فصل + منع توظيف</div></div>
-                <div class="item-card"><span class="red-badge">#05</span><div class="title"><i class="fas fa-exclamation-triangle"></i> عدم احترام المشرفين والقادة</div><div class="amount"><i class="fas fa-coins"></i> 750,000 ريال + إنذار نهائي</div></div>
-                <div class="item-card"><span class="red-badge">#06</span><div class="title"><i class="fas fa-theater-masks"></i> الاستهبال الميداني</div><div class="amount"><i class="fas fa-coins"></i> 1,000,000 ريال + فصل</div></div>
-                <div class="item-card"><span class="red-badge">#07</span><div class="title"><i class="fas fa-shield-alt"></i> إساءة استخدام الصلاحيات</div><div class="amount"><i class="fas fa-coins"></i> 1,500,000 ريال + إنذار</div></div>
-                <div class="item-card"><span class="red-badge">#08</span><div class="title"><i class="fas fa-clock"></i> التأخر عن الحضور الميداني</div><div class="amount"><i class="fas fa-coins"></i> 250,000 ريال</div></div>
-                <div class="item-card"><span class="red-badge">#09</span><div class="title"><i class="fas fa-door-open"></i> ترك النوبتجية دون استئذان</div><div class="amount"><i class="fas fa-coins"></i> 1,000,000 ريال + كسر رتبة</div></div>
-                <div class="item-card"><span class="red-badge">#10</span><div class="title"><i class="fas fa-user-secret"></i> افشاء أسرار العمل والقطاع</div><div class="amount"><i class="fas fa-user-slash"></i> فصل نهائي فوري</div></div>
-                <div class="item-card"><span class="red-badge">#11</span><div class="title"><i class="fas fa-handshake"></i> قبول رشوة أو هدايا غير قانونية</div><div class="amount"><i class="fas fa-user-slash"></i> فصل + تشهير وملاحقة</div></div>
-                <div class="item-card"><span class="red-badge">#12</span><div class="title"><i class="fas fa-tshirt"></i> عدم الالتزام بالزي الرسمي</div><div class="amount"><i class="fas fa-coins"></i> 300,000 ريال</div></div>
-                <div class="item-card"><span class="red-badge">#13</span><div class="title"><i class="fas fa-id-card"></i> عدم حمل الهوية الرسمية</div><div class="amount"><i class="fas fa-coins"></i> 200,000 ريال</div></div>
-                <div class="item-card"><span class="red-badge">#14</span><div class="title"><i class="fas fa-road"></i> القيادة المتهورة بالمركبة الرسمية</div><div class="amount"><i class="fas fa-coins"></i> 800,000 ريال + سحب رخصة</div></div>
-                <div class="item-card"><span class="red-badge">#15</span><div class="title"><i class="fas fa-parking"></i> الوقوف الخاطئ للمركبة</div><div class="amount"><i class="fas fa-coins"></i> 150,000 ريال</div></div>
-                <div class="item-card"><span class="red-badge">#16</span><div class="title"><i class="fas fa-users-slash"></i> إثارة المشاحنات بين الزملاء</div><div class="amount"><i class="fas fa-coins"></i> 600,000 ريال + إنذار</div></div>
-                <div class="item-card"><span class="red-badge">#17</span><div class="title"><i class="fas fa-bullhorn"></i> مقاطعة النداءات الرسمية</div><div class="amount"><i class="fas fa-coins"></i> 400,000 ريال</div></div>
-                <div class="item-card"><span class="red-badge">#18</span><div class="title"><i class="fas fa-bed"></i> النوم أثناء أوقات العمل</div><div class="amount"><i class="fas fa-coins"></i> 1,000,000 ريال + إنذار</div></div>
-                <div class="item-card"><span class="red-badge">#19</span><div class="title"><i class="fas fa-phone-slash"></i> تجاهل بلاغات العمل الميداني</div><div class="amount"><i class="fas fa-coins"></i> 1,200,000 ريال + كسر رتبة</div></div>
-                <div class="item-card"><span class="red-badge">#20</span><div class="title"><i class="fas fa-tools"></i> العبث بمعدات وأجهزة القطاع</div><div class="amount"><i class="fas fa-coins"></i> 1,500,000 ريال + تعويض</div></div>
-                <div class="item-card"><span class="red-badge">#21</span><div class="title"><i class="fas fa-graduation-cap"></i> التخلف عن الدورات الإجبارية</div><div class="amount"><i class="fas fa-coins"></i> 500,000 ريال</div></div>
-                <div class="item-card"><span class="red-badge">#22</span><div class="title"><i class="fas fa-file-invoice"></i> تقديم تقارير ميدانية كاذبة</div><div class="amount"><i class="fas fa-coins"></i> 2,000,000 ريال + فصل</div></div>
-                <div class="item-card"><span class="red-badge">#23</span><div class="title"><i class="fas fa-smoking"></i> التدخين في المواقع المحظورة</div><div class="amount"><i class="fas fa-coins"></i> 300,000 ريال</div></div>
-                <div class="item-card"><span class="red-badge">#24</span><div class="title"><i class="fas fa-mobile-alt"></i> استخدام الجوال في مواقف حرجة</div><div class="amount"><i class="fas fa-coins"></i> 400,000 ريال</div></div>
-                <div class="item-card"><span class="red-badge">#25</span><div class="title"><i class="fas fa-walking"></i> مغادرة موقع الحدث دون إذن</div><div class="amount"><i class="fas fa-coins"></i> 900,000 ريال</div></div>
-                <div class="item-card"><span class="red-badge">#26</span><div class="title"><i class="fas fa-hand-paper"></i> رفض تنفيذ الأوامر المشروعة</div><div class="amount"><i class="fas fa-coins"></i> 1,500,000 ريال + إنذار نهائي</div></div>
-                <div class="item-card"><span class="red-badge">#27</span><div class="title"><i class="fas fa-heartbeat"></i> التهاون في إسعاف الحالات الطارئة</div><div class="amount"><i class="fas fa-user-slash"></i> فصل فوري + تحقيق جنائي</div></div>
-                <div class="item-card"><span class="red-badge">#28</span><div class="title"><i class="fas fa-car-crash"></i> التسبب بحادث نتيجة إهمال جسيم</div><div class="amount"><i class="fas fa-coins"></i> 1,000,000 ريال + تحمل الإصلاح</div></div>
-                <div class="item-card"><span class="red-badge">#29</span><div class="title"><i class="fas fa-globe"></i> نشر صور أو فيديو سري عبر الإنترنت</div><div class="amount"><i class="fas fa-user-slash"></i> فصل فوري نهائي</div></div>
-                <div class="item-card"><span class="red-badge">#30</span><div class="title"><i class="fas fa-balance-scale"></i> تكرار المخالفات المنسوبة</div><div class="amount"><i class="fas fa-user-slash"></i> مضاعفة الجزاء أو الفصل</div></div>
-            </div>
-        `;
-
-        // HTML المكافآت المعتمدة
-        const sharedRewardsHtml = `
-            <h3 style="color:var(--ink);font-size:1.05rem;font-weight:800;margin:0 0 1rem;border-right:2px solid var(--line-strong);padding-right:10px;">
-                <i class="fas fa-gift"></i> نظام المكافآت والحوافز للقطاع
-            </h3>
-            <div class="grid-2col">
-                <div class="item-card"><span class="red-badge">#01</span><div class="title"><i class="fas fa-users"></i> سد العجز الميداني</div><div class="amount"><i class="fas fa-coins"></i> 500,000 ريال</div><div class="note">عند العمل بتميز والانضباط</div></div>
-                <div class="item-card"><span class="red-badge">#02</span><div class="title"><i class="fas fa-star"></i> الاجتهاد والتفاعل الأسبوعي</div><div class="amount"><i class="fas fa-coins"></i> 250,000 ريال</div><div class="note">لأكثر الموظفين نشاطاً</div></div>
-                <div class="item-card"><span class="red-badge">#03</span><div class="title"><i class="fas fa-trophy"></i> الإنجاز الميداني الاستثنائي</div><div class="amount"><i class="fas fa-coins"></i> 1,000,000 ريال</div><div class="note">بتقدير إدارة القطاع</div></div>
-                <div class="item-card"><span class="red-badge">#04</span><div class="title"><i class="fas fa-lightbulb"></i> المبادرات والتطوير الميداني</div><div class="amount"><i class="fas fa-coins"></i> 1,000,000 ريال</div><div class="note">تقديم أفكار تطويرية متميزة</div></div>
-            </div>
-        `;
-
         // ===== مسميات أداة المسمى الميداني لكل وظيفة =====
         const fieldToolConfig = {
             ems: {
@@ -1030,8 +923,6 @@
                 <div class="job-tabs">
                     <button class="tab-btn active" id="tabBtn_about" onclick="switchTab('about')"><i class="fas fa-info-circle"></i> التعريف بالوظيفة</button>
                     <button class="tab-btn" id="tabBtn_tool" onclick="switchTab('tool')"><i class="fas fa-id-badge"></i> المسمى الميداني</button>
-                    <button class="tab-btn" id="tabBtn_laws" onclick="switchTab('laws')"><i class="fas fa-gavel"></i> القوانين واللوائح</button>
-                    <button class="tab-btn" id="tabBtn_rewards" onclick="switchTab('rewards')"><i class="fas fa-gift"></i> المكافآت والحوافز</button>
                 </div>
 
                 <!-- تبويب التعريف -->
@@ -1078,15 +969,6 @@
                     </div>
                 </div>
 
-                <!-- تبويب القوانين -->
-                <div class="tab-pane" id="tabPane_laws">
-                    ${sharedLawsHtml}
-                </div>
-
-                <!-- تبويب المكافآت -->
-                <div class="tab-pane" id="tabPane_rewards">
-                    ${sharedRewardsHtml}
-                </div>
             `;
 
             window.scrollTo({ top: 0, behavior: 'smooth' });
